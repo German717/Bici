@@ -1,0 +1,66 @@
+.contenido-home {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.grilla-productos {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.tarjeta-bici {
+  background-color: white;
+  border: 1px solid #eaeaea;
+  border-radius: 10px;
+  padding: 20px;
+  width: 280px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.tarjeta-bici:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.imagen-contenedor {
+  height: 180px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  overflow: hidden;
+  background-color: #f4f4f4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imagen-bici {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.descripcion-corta {
+  font-size: 0.9rem;
+  color: #666;
+  margin: 10px 0;
+  flex-grow: 1; /* Empuja el botón hacia abajo si el texto es corto */
+}
+
+.precio {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #27ae60;
+  margin: 10px 0;
+}
+
+.stock {
+  font-size: 0.85rem;
+  color: #e67e22;
+  margin-bottom: 15px;
+}
